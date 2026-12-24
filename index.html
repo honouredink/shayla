@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission Handmade</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Lobster&family=Salsa&family=Zeyada&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- MIRACULOUS BOX ENTRANCE -->
+    <section id="entrance" class="screen">
+        <div class="entrance-content">
+            <p class="subtitle">W birthday gift, am i right?</p>
+            <h1>Da Miraculous Box</h1>
+            <p class="entrance-description">I'm such a nerd T-T</p>
+
+            <div class="box-scene" id="boxScene"
+                 role="button" tabindex="0"
+                 aria-label="Open the Miraculous Box"
+                 onclick="openBox()"
+                 onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openBox(); }">
+                <div class="jewel-box">
+                    <div class="box-lid">
+                        <div class="box-emblem">🐞</div>
+                    </div>
+                    <div class="box-base">
+                        <div class="box-inner">✨</div>
+                    </div>
+                </div>
+            </div>
+
+            <p id="boxHint">Click the box dumbi</p>
+
+            <!-- WHOLE WEBSITE PASSWORD -->
+            <div id="passwordPanel" class="password-panel">
+                <p>Welcome, my cutie patootie.</p>
+                <input type="password" id="password" placeholder="Our secret password">
+                <button onclick="enterWebsite()">CLICK THE BUTTON STOP DROOLING.</button>
+                <p id="error"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN WEBSITE -->
+    <main id="website" class="hidden">
+
+      <nav>
+    <span class="logo">Makeshift Paris trust</span>
+
+    <!-- MUSIC PLAYER -->
+    <div class="nav-music">
+        <button class="music-toggle" onclick="toggleMusic()">
+            ♫ Our little playlist
+            <span>♡</span>
+        </button>
+
+        <div class="music-dropdown hidden" id="musicDropdown">
+            <iframe
+                src="https://open.spotify.com/embed/playlist/5SYtK4kjJrxRkbP57dDlbp?utm_source=generator&theme=0"
+                width="100%"
+                height="352"
+                frameborder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <div class="nav-links">
+        <button onclick="showPage('home')">Home</button>
+        <button onclick="showPage('memories')">Memoriez</button>
+        <button onclick="showPage('letters')">Letterz</button>
+         <button onclick="showPage('art')">Art Gallery</button>
+    </div>
+</nav>
+
+        <!-- HOME -->
+        <section id="home" class="page active">
+            <div class="paris-overlay"></div>
+
+            <div class="paris-content">
+                <p class="paris-label" style="font-family:'Zedaya', cursive; font-weight: 400; font-style: normal;">✦ OMG so pretty website ✦</p>
+                <h1 style=" font-family: Lobster, sans-serif;  font-weight: 400;  font-style: normal;">Bon Apetit' </h1>
+
+                <p class="paris-description" style="font-family:'Zedaya', cursive; font-weight: 400; font-style: normal;">
+                    Uh idk french except bon apetit' so i just put it there w speed i love u bbg mwa mwa oui oui :D
+                </p>
+
+                <div class="paris-divider">✧ ── 🐞 ── ✧</div>
+
+                <button onclick="showPage('memories')">
+                    Fun little button that forces u to see our pictures
+                </button>
+            </div>
+
+            <div class="paris-footer">
+                Made by ur cute boyfriend AND future hubby as a bday gift (Technically handmade) :D
+            </div>
+        </section>
+
+        <!-- MEMORIES -->
+        <section id="memories" class="page">
+            <h1 style="font-family:'Zedaya', cursive; font-weight: 400; font-style: normal;">FOTOSSSSSSS</h1>
+            <p>U LOOKZ SEXY IN ALL OF THEM IDC IF THEY ROBLOX PICS</p>
+<!-- PHOTO UPLOAD -->
+<div class="photo-upload-area">
+
+    <label for="photoUploadInput" class="upload-button">
+        ＋ Upload Photo
+    </label>
+
+    <input
+        type="file"
+        id="photoUploadInput"
+        accept="image/*"
+        multiple
+        hidden
+    >
+
+    <p id="photoUploadMessage">
+        Add a little more to our collection ✨
+    </p>
+
+</div>
+            <div class="photo-grid">
+
+                <div class="photo-card">
+                    <img src="images/img1.jpg" alt="Memory 1">
+                    <p>Cutie</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/img2.jpg" alt="Memory 2">
+                    <p>Cutie closeup</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/img3.jpg" alt="Memory 3">
+                    <p>Kriyu cutie</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/im4.jpg" alt="Memory 4">
+                    <p>sexy cutie</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/img5.jpg" alt="Memory 5">
+                    <p>smol cutie</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/img6.jpg" alt="Memory 6">
+                    <p>me and cutie</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/img7.jpg" alt="Memory 7">
+                    <p>my kitty cutie</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/img8.jpg" alt="Memory 8">
+                    <p>cutie on ma godi</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- LETTERS -->
+        <section id="letters" class="page">
+            <h1>Letterzz</h1>
+            <p>We can writee letters to eachother hereee :D</p>
+
+            <!-- LETTER LOGIN -->
+            <div id="letterLoginPanel" class="journal letter-login">
+                <h2>Open our little letter box 💌</h2>
+                <p>Sign in to read and send letters.</p>
+
+                <form id="letterLoginForm" onsubmit="event.preventDefault(); loginToLetters();">
+
+                    <label for="letterEmail">Email</label>
+                    <input
+                        type="email"
+                        id="letterEmail"
+                        placeholder="Your email"
+                        autocomplete="username"
+                        required
+                    >
+
+                    <label for="letterPassword">Password</label>
+                    <input
+                        type="password"
+                        id="letterPassword"
+                        placeholder="Your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button type="submit">Open Letter Box</button>
+                    <p id="letterLoginError" role="alert"></p>
+
+                </form>
+            </div>
+
+            <!-- INBOX -->
+            <div id="letterInbox" class="journal letter-inbox hidden">
+
+                <div class="letter-inbox-header">
+                    <div>
+                        <h2>Our Letters 💌</h2>
+                        <p id="letterSignedInAs"></p>
+                    </div>
+
+                    <button type="button" onclick="logoutLetters()">
+                        Log out
+                    </button>
+                </div>
+
+                <button type="button" onclick="showComposeForm()">
+                    ＋ Write a letter
+                </button>
+
+                <div id="letterList" class="letter-list">
+                    <!-- Letters will appear here -->
+                </div>
+
+                <p id="letterInboxMessage"></p>
+            </div>
+
+            <!-- WRITE A LETTER -->
+            <div id="letterComposePanel" class="journal letter-compose hidden">
+
+                <h2>Write a letter ✍️</h2>
+
+                <form id="composeLetterForm" onsubmit="event.preventDefault(); sendLetter();">
+
+                    <label for="letterRecipient">Send to</label>
+
+                    <select id="letterRecipient" required>
+                        <option value="">Choose who to send it to</option>
+                    </select>
+
+                    <label for="letterSubject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="letterSubject"
+                        placeholder="Put the title here dumbi"
+                        required
+                    >
+
+                    <label for="letterBody">Your letter</label>
+
+                    <textarea
+                        id="letterBody"
+                        rows="8"
+                        placeholder="dA BODY..."
+                        required
+                    ></textarea>
+
+                    <button type="submit">Send da Letter</button>
+
+                    <button type="button" onclick="hideComposeForm()">
+                        Cancel
+                    </button>
+
+                    <p id="letterComposeMessage" role="status"></p>
+
+                </form>
+            </div>
+
+            <!-- READ A LETTER -->
+            <div id="letterReader" class="journal letter-reader hidden">
+
+                <button type="button" onclick="backToInbox()">
+                    ← Back to inbox
+                </button>
+
+                <p id="openedLetterFrom"></p>
+                <h2 id="openedLetterSubject"></h2>
+                <p id="openedLetterDate"></p>
+
+                <div id="openedLetterBody"></div>
+
+            </div>
+
+        </section>
+        <!-- ART GALLERY -->
+        <section id="art" class="page">
+
+            <h1>Our Little Art Gallery 🎨</h1>
+            <p>A little place for all your masterpieces ✨</p>
+            <p> You can show me all ur art stuff that u wanna show when we far apart ;D</p>
+
+            <div class="art-upload-area">
+                <label for="artUploadInput" class="upload-button">
+                    ＋ Upload Artwork
+                </label>
+
+                <input
+                    type="file"
+                    id="artUploadInput"
+                    accept="image/*"
+                    multiple
+                    hidden
+                >
+
+                <p id="artUploadMessage">
+                    Every masterpiece deserves a place here 💗
+                </p>
+            </div>
+
+            <div id="artGalleryGrid" class="art-gallery-grid"></div>
+
+        </section>
+
+<!-- ARTWORK LIGHTBOX -->
+<div id="artLightbox" class="art-lightbox hidden">
+
+    <button id="closeArtLightbox" class="art-lightbox-close">
+        ✕
+    </button>
+
+    <div class="art-lightbox-content">
+
+        <img id="lightboxArtImage" src="" alt="Artwork">
+
+        <h2 id="lightboxArtTitle"></h2>
+
+        <p id="lightboxArtDescription"></p>
+
+        <small id="lightboxArtDate"></small>
+
+    </div>
+
+</div>
+
+    </main>
+    <!-- PHOTO LIGHTBOX -->
+    <div id="photoLightbox" class="photo-lightbox"
+         role="dialog" aria-modal="true"
+         aria-label="Expanded memory">
+
+        <button id="closeLightbox"
+                class="lightbox-close"
+                type="button"
+                aria-label="Close photo">
+            ✕
+        </button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+            <p id="lightboxCaption"></p>
+        </div>
+
+    </div>
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
